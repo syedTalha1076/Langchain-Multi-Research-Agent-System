@@ -20,6 +20,7 @@ dependencies = [
     "python-dotenv>=1.2.3",
     "readability-lxml>=0.8.4.1",
     "requests>=2.34.2",
+    "rich>=15.0.0",
     "streamlit>=1.62.0",
     "tavily-python>=0.8.0",
     "trafilatura>=2.2.0",
@@ -32,3 +33,6 @@ langchain-multi-research-agent-system = "langchain_multi_research_agent_system:m
 [build-system]
 requires = ["uv_build>=0.12.1,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+package = false
